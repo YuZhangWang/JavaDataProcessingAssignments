@@ -30,7 +30,7 @@
 | 原始目录 | `Java/32DataProcessingAssignments` |
 | 早期聚合仓库 | [`Java-Demo`](https://github.com/YuZhangWang/Java-Demo) |
 | 独立仓库 | [`JavaDataProcessingAssignments`](https://github.com/YuZhangWang/JavaDataProcessingAssignments) |
-| 配套博客 | [Data Processing Assignments](https://yuzhang.wang/project-java-data-processing-assignments/) |
+| 配套博客 | [Data Processing Assignments](https://yuzhang.wang/264-java-data-processing-assignments/) |
 
 ## 目录结构
 
@@ -134,7 +134,7 @@ public class Work927
 
 ## 相关文章
 
-- 博客文章：[Data Processing Assignments](https://yuzhang.wang/project-java-data-processing-assignments/)
+- 博客文章：[Data Processing Assignments](https://yuzhang.wang/264-java-data-processing-assignments/)
 - GitHub 仓库：[JavaDataProcessingAssignments](https://github.com/YuZhangWang/JavaDataProcessingAssignments)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
